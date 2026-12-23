@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 810" preserveAspectRatio="none" fill="none" stroke-linecap="round">
+<defs><g id="marks">
+<path stroke-width=".75" d="M65 47l22 -13m-20 16l10 -7M504 76q17 -6 34 -16M567 165l12 -23M92 721q-20 12 -37 29m7 -2l13 -11M463 763l51 -12m-18 8l21 -6M549 682l21 -32"/>
+<path stroke-width=".48" d="M152 100l30 -14m-18 7l-3 -9M571 259l-10 6M88 604l36 -31M336 711l26 8M418 154l13 -4M117 766l-8 11M393 623l19 -13M478 752l5 15M67 234l15 -5M568 542q-14 12 -18 22"/>
+<path stroke-width="1.2" d="M10 144l2 -16M592 722l-3 11M535 800l17 -1M45 9l8 -1M588 41l2 8M73 802l16 -2"/>
+</g></defs>
+<use href="#marks" stroke="#85745e" opacity=".31"/><use href="#marks" transform="translate(.2 .85)" stroke="#fffef8" opacity=".65"/>
+</svg>
